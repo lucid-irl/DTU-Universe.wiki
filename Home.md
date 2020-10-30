@@ -12,3 +12,4 @@ Các tính năng lớn tiếp theo chúng tôi đang hướng tới là:
 * Dựa theo thời gian rảnh của người dùng là xếp lịch.
 
 ## Các cột mốc quan trọng
+25/10/2020: Thành lập Start-up, ứng dụng thành hình.
