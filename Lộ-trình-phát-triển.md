@@ -10,3 +10,4 @@ Các tính năng lớn tiếp theo chúng tôi đang hướng tới là:
 * Lọc các lớp theo khoa và chuyên ngành (1 tháng).
 * Hướng đến xếp lịch tự động theo môn (2 tháng).
 * Dựa theo thời gian rảnh của người dùng là xếp lịch (1 tháng).
+*Mọi deadline sẽ trở thành vô hạn nếu không có Donate từ các bạn (sinh viên và giảng viên Duy Tân), xin cảm ơn.*
