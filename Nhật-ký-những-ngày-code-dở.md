@@ -11,4 +11,7 @@ Mình nghĩ ra được cách làm cho VSCode hiểu được QObject trả về
 13/11/2020 Thứ Sáu
 
 Cục nợ kỹ thuật là cục nợ mà ai cũng muốn giảm thiếu. Những lúc tôi tưởng chừng kiến trúc của mình an toàn và thấy rằng không có cục nợ kỹ thuật nào ở đây thì đùng một phát, khi chỉnh nó về đúng hướng thì tôi nhận ra rằng cục nợ này to đến cỡ nào. Và rồi...
-Sai ban đầu ngay từ ý tưởng, đến kiến trúc nó sẽ tạo ra một cục nợ to thật to nấp mình vô cùng kỹ cho đến khi ta định hướng dự án lại cho nó đi đúng hướng.
+Sai ban đầu ngay từ ý tưởng, đến kiến trúc nó sẽ tạo ra một cục nợ to thật to nấp mình vô cùng kỹ cho đến khi ta định hướng dự án lại cho nó đi đúng hướng, nó xuất hiện và vả vào mặt mình rằng:
+* Một phương thức hoặc hàm phải thao tác trên tham số được truyền vào nó, không được thao tác trên một biến toàn cục.
+* Một phương thức, hàm cần phải giữ được những liên kết lỏng lẻo với class cha/file chứa nó.
+* Kiến trúc kỹ càng là cần thiết.
