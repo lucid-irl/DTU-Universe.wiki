@@ -7,3 +7,8 @@ Biết là xoá đi chất xám của bản thân thì tiếc lắm. Nhưng đâ
 12/11/2020
 
 Mình nghĩ ra được cách làm cho VSCode hiểu được QObject trả về từ findChild là QWidget gì. Nó kiểu như một dạng ép kiểu cú pháp nhằm giúp thuận tiện hơn trong lúc code.
+
+13/11/2020 Thứ Sáu
+
+Cục nợ kỹ thuật là cục nợ mà ai cũng muốn giảm thiếu. Những lúc tôi tưởng chừng kiến trúc của mình an toàn và thấy rằng không có cục nợ kỹ thuật nào ở đây thì đùng một phát, khi chỉnh nó về đúng hướng thì tôi nhận ra rằng cục nợ này to đến cỡ nào. Và rồi...
+Sai ban đầu ngay từ ý tưởng, đến kiến trúc nó sẽ tạo ra một cục nợ to thật to nấp mình vô cùng kỹ cho đến khi ta định hướng dự án lại cho nó đi đúng hướng.
