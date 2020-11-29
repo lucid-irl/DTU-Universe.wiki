@@ -16,6 +16,6 @@ Một class tuỳ chỉnh dưới dạng một item trong QListWidget.
 
 # Các class khác xử lý các việc linh tinh
 ## ConvertType Class
-Dùng để chuyển một widget trong file .ui thành một QWidget trong chương trình Python thông qua id của chúng.
+Dùng để chuyển một widget trong file .ui thành một QWidget trong chương trình Python thông qua id của chúng. Class này giúp giải quyết nhiều vấn đề về nhắc lệnh của VSCode.
 ## FlowLayout Class
 Triển khai giao diện dưới dạng FlowLayout.
