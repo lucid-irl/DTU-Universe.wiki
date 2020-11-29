@@ -10,7 +10,7 @@
 * 
 # Thêm một chức năng mới
 
-
+> [Chuẩn bị một kiến trúc tử tế](https://github.com/MrSometimeswinmid/DoAn/wiki/Chu%E1%BA%A9n-b%E1%BB%8B-m%E1%BB%99t-ki%E1%BA%BFn-tr%C3%BAc-t%E1%BB%AD-t%E1%BA%BF)
 # Thông tin
 * [Nhật ký những ngày code dở](https://github.com/MrSometimeswinmid/DoAn/wiki/Nh%E1%BA%ADt-k%C3%BD-nh%E1%BB%AFng-ng%C3%A0y-code-d%E1%BB%9F)
 
