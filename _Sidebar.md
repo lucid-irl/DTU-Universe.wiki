@@ -7,5 +7,4 @@
 * [Các class quan trọng](https://github.com/MrSometimeswinmid/DoAn/wiki/C%C3%A1c-Class-c%C3%B3-trong-CS4RSA)
 
 # Thông tin
-
-
+![Code code code](https://media.tenor.com/images/d338396c0aa02100f67a0418b972162f/tenor.gif)
