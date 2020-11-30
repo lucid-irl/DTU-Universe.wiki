@@ -19,3 +19,7 @@ Sai ban đầu ngay từ ý tưởng, đến kiến trúc nó sẽ tạo ra mộ
 **16/11/2000**
 
 Thực hiện xoá item trong list hãy dùng while thay vì for.
+
+**30/11/2020**
+
+Với PyQt5, sử dụng signal để phát đi những sự kiện thay vì bắt giá trị trả về từ return. Chúng hiệu quả trong trường hợp class Dữ liệu con có sự thay đổi trong runtime.
