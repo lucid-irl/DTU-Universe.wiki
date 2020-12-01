@@ -25,5 +25,5 @@ Với document nhiều dòng.
 """
 # Biến toàn cục, thuộc tính toàn cục phạm vi class hoặc module
 * Danh từ, IN HOA, cách nhau bằng dấu gạch nối. Ví dụ: `CONTEXT_CURRENT_SUBJECT`.
-# Tên biến thông dường, thuộc tính class
+# Tên biến thông thường, thuộc tính class
 Viết thường, cách nhau bằng dấu gạch nối. Ví dụ: `get_something_in_someone`.
